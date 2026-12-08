@@ -1,0 +1,9 @@
+# MATLAB / Simulink build output and editor backups
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mexw64
+codegen/
+.DS_Store
+Thumbs.db
